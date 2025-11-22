@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "updates": {
+      "enabled": false,
+      "checkAutomatically": "NEVER"
+    },
+    "runtimeVersion": {
+      "policy": "nativeVersion"
+    }
+  }
+}
